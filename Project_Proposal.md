@@ -3,7 +3,7 @@
 **Course:** CSCI 3509: Intro to Software Engineering  
 **Semester:** Fall 2026  
 **Instructor:** Kamila Ismayilova  
-**Project Team:** Squad B
+**Project Team:** Group 6
 
 _Submitted in partial fulfillment of the requirements of the CSCI 3509: Intro to Software Engineering course project._
 

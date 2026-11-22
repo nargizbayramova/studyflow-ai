@@ -169,7 +169,7 @@ async def greeting(request: Request) -> HTMLResponse:
     </section>
 
     <section class="section">
-      <h2>Project Team — Syntax Squad</h2>
+      <h2>Project Team — Group 6</h2>
       <div class="grid">
         {team_cards}
       </div>
